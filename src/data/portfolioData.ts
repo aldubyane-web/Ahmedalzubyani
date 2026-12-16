@@ -47,12 +47,12 @@ export interface CertificateItem {
 }
 
 export const PORTFOLIO_ASSETS = {
-  heroStudio: '/src/assets/images/hero_alchemy_studio_1797426221575.jpg',
-  tenderPlatform: '/src/assets/images/app_tender_platform_1797426223696.jpg',
-  mukhattati: '/src/assets/images/app_mukhattati_1797426222894.jpg',
-  siteInspector: '/src/assets/images/app_site_inspector_1797426224278.jpg',
-  legalConsultant: '/src/assets/images/app_legal_consultant_1797426223278.jpg',
-  cosmosHorizon: '/src/assets/images/achievement_cosmos_horizon_1797426225964.jpg',
+  heroStudio: 'src/assets/images/hero_alchemy_studio_1797426221575.jpg',
+  tenderPlatform: 'src/assets/images/app_tender_platform_1797426223696.jpg',
+  mukhattati: 'src/assets/images/app_mukhattati_1797426222894.jpg',
+  siteInspector: 'src/assets/images/app_site_inspector_1797426224278.jpg',
+  legalConsultant: 'src/assets/images/app_legal_consultant_1797426223278.jpg',
+  cosmosHorizon: 'src/assets/images/achievement_cosmos_horizon_1797426225964.jpg',
 };
 
 export const CONTACT_INFO = {
@@ -776,8 +776,8 @@ export const CERTIFICATES_CONTENT = {
       },
       credentialType: { ar: 'شهادة احترافية', en: 'Professional Certificate' },
       issuedDate: { ar: '14 أغسطس 2026', en: 'Aug 14, 2026' },
-      pdfUrl: '/assets/aistudio/Google_AI_Professional_Certificate_74069711.pdf',
-      thumbnailUrl: '/assets/certificates/Google_AI_Professional_Certificate_74069711.jpg',
+      pdfUrl: 'assets/aistudio/Google_AI_Professional_Certificate_74069711.pdf',
+      thumbnailUrl: 'assets/certificates/Google_AI_Professional_Certificate_74069711.jpg',
       verifyUrl: 'https://coursera.org/verify/professional-cert/HOVH38QSGJ0L',
     },
     {
@@ -792,8 +792,8 @@ export const CERTIFICATES_CONTENT = {
       },
       credentialType: { ar: 'شهادة تخصصية', en: 'Course Certificate' },
       issuedDate: { ar: '14 أغسطس 2026', en: 'Aug 14, 2026' },
-      pdfUrl: '/assets/aistudio/AI_for_App_Building_04c784bd.pdf',
-      thumbnailUrl: '/assets/certificates/AI_for_App_Building_04c784bd.jpg',
+      pdfUrl: 'assets/aistudio/AI_for_App_Building_04c784bd.pdf',
+      thumbnailUrl: 'assets/certificates/AI_for_App_Building_04c784bd.jpg',
       verifyUrl: 'https://coursera.org/verify/5I3QISUSTZ38',
     },
     {
@@ -808,8 +808,8 @@ export const CERTIFICATES_CONTENT = {
       },
       credentialType: { ar: 'شهادة تخصصية', en: 'Course Certificate' },
       issuedDate: { ar: '14 أغسطس 2026', en: 'Aug 14, 2026' },
-      pdfUrl: '/assets/aistudio/AI_for_App_Deployment_9e28fcab.pdf',
-      thumbnailUrl: '/assets/certificates/AI_for_App_Deployment_9e28fcab.jpg',
+      pdfUrl: 'assets/aistudio/AI_for_App_Deployment_9e28fcab.pdf',
+      thumbnailUrl: 'assets/certificates/AI_for_App_Deployment_9e28fcab.jpg',
       verifyUrl: 'https://coursera.org/verify/6B4OCBOEDIWT',
     },
     {
@@ -824,8 +824,8 @@ export const CERTIFICATES_CONTENT = {
       },
       credentialType: { ar: 'شهادة تخصصية', en: 'Course Certificate' },
       issuedDate: { ar: '13 أغسطس 2026', en: 'Aug 13, 2026' },
-      pdfUrl: '/assets/aistudio/AI_for_Brainstorming_and_Planning_1844a696.pdf',
-      thumbnailUrl: '/assets/certificates/AI_for_Brainstorming_and_Planning_1844a696.jpg',
+      pdfUrl: 'assets/aistudio/AI_for_Brainstorming_and_Planning_1844a696.pdf',
+      thumbnailUrl: 'assets/certificates/AI_for_Brainstorming_and_Planning_1844a696.jpg',
       verifyUrl: 'https://coursera.org/verify/1A370IKO0IZ9',
     },
     {
@@ -840,8 +840,8 @@ export const CERTIFICATES_CONTENT = {
       },
       credentialType: { ar: 'شهادة تخصصية', en: 'Course Certificate' },
       issuedDate: { ar: '13 أغسطس 2026', en: 'Aug 13, 2026' },
-      pdfUrl: '/assets/aistudio/AI_for_Content_Creation_16adf8b6.pdf',
-      thumbnailUrl: '/assets/certificates/AI_for_Content_Creation_16adf8b6.jpg',
+      pdfUrl: 'assets/aistudio/AI_for_Content_Creation_16adf8b6.pdf',
+      thumbnailUrl: 'assets/certificates/AI_for_Content_Creation_16adf8b6.jpg',
       verifyUrl: 'https://coursera.org/verify/5EWBLRM4LHB0',
     },
     {
@@ -856,8 +856,8 @@ export const CERTIFICATES_CONTENT = {
       },
       credentialType: { ar: 'شهادة تخصصية', en: 'Course Certificate' },
       issuedDate: { ar: '13 أغسطس 2026', en: 'Aug 13, 2026' },
-      pdfUrl: '/assets/aistudio/AI_for_Data_Analysis_8ff8942c.pdf',
-      thumbnailUrl: '/assets/certificates/AI_for_Data_Analysis_8ff8942c.jpg',
+      pdfUrl: 'assets/aistudio/AI_for_Data_Analysis_8ff8942c.pdf',
+      thumbnailUrl: 'assets/certificates/AI_for_Data_Analysis_8ff8942c.jpg',
       verifyUrl: 'https://coursera.org/verify/GR2XYRJUW8EH',
     },
     {
@@ -872,8 +872,8 @@ export const CERTIFICATES_CONTENT = {
       },
       credentialType: { ar: 'شهادة تخصصية', en: 'Course Certificate' },
       issuedDate: { ar: '13 أغسطس 2026', en: 'Aug 13, 2026' },
-      pdfUrl: '/assets/aistudio/AI_for_Research_and_Insights_101d6eae.pdf',
-      thumbnailUrl: '/assets/certificates/AI_for_Research_and_Insights_101d6eae.jpg',
+      pdfUrl: 'assets/aistudio/AI_for_Research_and_Insights_101d6eae.pdf',
+      thumbnailUrl: 'assets/certificates/AI_for_Research_and_Insights_101d6eae.jpg',
       verifyUrl: 'https://coursera.org/verify/FEQH504R5UJ8',
     },
     {
@@ -888,8 +888,8 @@ export const CERTIFICATES_CONTENT = {
       },
       credentialType: { ar: 'شهادة تخصصية', en: 'Course Certificate' },
       issuedDate: { ar: '13 أغسطس 2026', en: 'Aug 13, 2026' },
-      pdfUrl: '/assets/aistudio/AI_for_Writing_and_Communicating_e8e02185.pdf',
-      thumbnailUrl: '/assets/certificates/AI_for_Writing_and_Communicating_e8e02185.jpg',
+      pdfUrl: 'assets/aistudio/AI_for_Writing_and_Communicating_e8e02185.pdf',
+      thumbnailUrl: 'assets/certificates/AI_for_Writing_and_Communicating_e8e02185.jpg',
       verifyUrl: 'https://coursera.org/verify/ST1B2341FAT6',
     },
     {
@@ -904,8 +904,8 @@ export const CERTIFICATES_CONTENT = {
       },
       credentialType: { ar: 'شهادة تخصصية', en: 'Course Certificate' },
       issuedDate: { ar: '13 أغسطس 2026', en: 'Aug 13, 2026' },
-      pdfUrl: '/assets/aistudio/upload_f88649ea.pdf',
-      thumbnailUrl: '/assets/certificates/upload_f88649ea.jpg',
+      pdfUrl: 'assets/aistudio/upload_f88649ea.pdf',
+      thumbnailUrl: 'assets/certificates/upload_f88649ea.jpg',
       verifyUrl: 'https://coursera.org/verify/5XT8K7WH8DCH',
     },
     {
@@ -921,8 +921,8 @@ export const CERTIFICATES_CONTENT = {
       credentialType: { ar: 'مشروع متميز', en: 'Featured Project' },
       issuedDate: { ar: '15 يوليو 2026', en: 'July 15, 2026' },
       credentialCode: 'KANZ-ATT-46DCF5AB54',
-      pdfUrl: '/assets/aistudio/AI_Training_Hackathon___Featured_Project_6d63a2ec.pdf',
-      thumbnailUrl: '/assets/certificates/AI_Training_Hackathon___Featured_Project_6d63a2ec.jpg',
+      pdfUrl: 'assets/aistudio/AI_Training_Hackathon___Featured_Project_6d63a2ec.pdf',
+      thumbnailUrl: 'assets/certificates/AI_Training_Hackathon___Featured_Project_6d63a2ec.jpg',
     },
     {
       id: 'nasa-galactic-solver',
@@ -936,7 +936,7 @@ export const CERTIFICATES_CONTENT = {
       },
       credentialType: { ar: 'تكريم عالمي موثق', en: 'Official Global Certificate' },
       issuedDate: { ar: '14–15 نوفمبر 2026', en: 'Nov 14–15, 2026' },
-      thumbnailUrl: '/assets/aistudio/144513_2_rmu8_159b1cc5.jpg',
+      thumbnailUrl: 'assets/aistudio/144513_2_rmu8_159b1cc5.jpg',
     },
     {
       id: 'guinness-world-records',
@@ -950,8 +950,8 @@ export const CERTIFICATES_CONTENT = {
       },
       credentialType: { ar: 'رقم قياسي عالمي', en: 'Record Holder' },
       issuedDate: { ar: '15 يوليو 2026', en: 'July 15, 2026' },
-      pdfUrl: '/assets/aistudio/upload-acee10d7_acee10d7.pdf',
-      thumbnailUrl: '/assets/aistudio/154912_3_f3mj_bfeb44ec.jpg',
+      pdfUrl: 'assets/aistudio/upload-acee10d7_acee10d7.pdf',
+      thumbnailUrl: 'assets/aistudio/154912_3_f3mj_bfeb44ec.jpg',
     },
     {
       id: 'mot-ai-applications',
@@ -971,8 +971,8 @@ export const CERTIFICATES_CONTENT = {
       },
       credentialType: { ar: 'شهادة إتمام برنامج', en: 'Training Certificate' },
       issuedDate: { ar: '10 أكتوبر 2026', en: 'Oct 10, 2026' },
-      pdfUrl: '/assets/aistudio/MOT_mot_005_aa8241d9.pdf',
-      thumbnailUrl: '/assets/certificates/MOT_mot_005_aa8241d9.jpg',
+      pdfUrl: 'assets/aistudio/MOT_mot_005_aa8241d9.pdf',
+      thumbnailUrl: 'assets/certificates/MOT_mot_005_aa8241d9.jpg',
     },
     {
       id: 'mot-data-science',
@@ -992,8 +992,8 @@ export const CERTIFICATES_CONTENT = {
       },
       credentialType: { ar: 'شهادة إتمام برنامج', en: 'Training Certificate' },
       issuedDate: { ar: '12 أكتوبر 2026', en: 'Oct 12, 2026' },
-      pdfUrl: '/assets/aistudio/MOT_mot_007_0f760126.pdf',
-      thumbnailUrl: '/assets/certificates/MOT_mot_007_0f760126.jpg',
+      pdfUrl: 'assets/aistudio/MOT_mot_007_0f760126.pdf',
+      thumbnailUrl: 'assets/certificates/MOT_mot_007_0f760126.jpg',
     },
     {
       id: 'hrsd-freelancing-practitioner-cert',
@@ -1014,8 +1014,8 @@ export const CERTIFICATES_CONTENT = {
       credentialType: { ar: 'وثيقة ممارس حر', en: 'Practitioner Certificate' },
       issuedDate: { ar: '08 أكتوبر 2026 — 08 أكتوبر 2027', en: '08 October 2026 – 08 October 2027' },
       credentialCode: 'FL-115894515',
-      pdfUrl: '/assets/aistudio/upload-618e48b6_618e48b6.pdf',
-      thumbnailUrl: '/assets/certificates/upload-618e48b6_618e48b6.jpg',
+      pdfUrl: 'assets/aistudio/upload-618e48b6_618e48b6.pdf',
+      thumbnailUrl: 'assets/certificates/upload-618e48b6_618e48b6.jpg',
     },
   ] as CertificateItem[],
 };
