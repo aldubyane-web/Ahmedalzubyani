@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { ShieldCheck } from 'lucide-react';
 import { CONTACT_INFO, LEGAL_CONTENT, Language, NAV_LINKS } from '../data/portfolioData';
 import { BidiText } from './BidiText';
+import { LinkedInIcon } from './LinkedInIcon';
 
 interface LegalFooterProps {
   lang: Language;
@@ -174,6 +175,21 @@ export function LegalFooter({ lang, onToggleLang }: LegalFooterProps) {
                 dir="ltr"
               >
                 {CONTACT_INFO.email}
+              </a>
+              <span aria-hidden="true">·</span>
+              <a
+                href={CONTACT_INFO.linkedinUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={
+                  lang === 'ar'
+                    ? 'الملف الشخصي على لينكدإن — أحمد الذبياني'
+                    : 'Ahmed Al-Dhubyani on LinkedIn'
+                }
+                className="inline-flex items-center gap-1.5 text-[#E8C868] transition-colors hover:text-[#F5F2EB]"
+              >
+                <LinkedInIcon className="h-3.5 w-3.5 shrink-0" />
+                <span>{lang === 'ar' ? 'لينكدإن' : 'LinkedIn'}</span>
               </a>
             </div>
           </div>

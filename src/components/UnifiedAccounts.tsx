@@ -11,6 +11,7 @@ import {
 } from 'lucide-react';
 import { Language, UNIFIED_ACCOUNTS_CONTENT } from '../data/portfolioData';
 import { BidiText } from './BidiText';
+import { LinkedInIcon } from './LinkedInIcon';
 
 interface UnifiedAccountsProps {
   lang: Language;
@@ -54,14 +55,19 @@ export function UnifiedAccounts({ lang }: UnifiedAccountsProps) {
           <div className="divide-y divide-white/10">
             {UNIFIED_ACCOUNTS_CONTENT.items.map((account) => {
               const isCopied = copiedId === account.id;
+              const labelText =
+                typeof account.label === 'string' ? account.label : account.label[lang];
+              const isStaticLatin = typeof account.label === 'string';
               const Icon =
                 account.id === 'website'
                   ? Globe
                   : account.id === 'email'
                     ? Mail
-                    : account.id === 'facebook'
-                      ? Share2
-                      : AtSign;
+                    : account.id === 'linkedin'
+                      ? LinkedInIcon
+                      : account.id === 'facebook'
+                        ? Share2
+                        : AtSign;
 
               return (
                 <div
@@ -80,10 +86,19 @@ export function UnifiedAccounts({ lang }: UnifiedAccountsProps) {
                         href={account.href}
                         target={account.external ? '_blank' : undefined}
                         rel={account.external ? 'noopener noreferrer' : undefined}
-                        dir="ltr"
-                        className="font-mono-tabular bidi-isolate mt-0.5 block truncate text-sm font-semibold text-[#F5F2EB] transition-colors hover:text-[#E8C868] sm:text-base"
+                        aria-label={
+                          lang === 'ar' ? `فتح حساب ${labelText}` : `Open ${labelText} profile`
+                        }
+                        dir={isStaticLatin ? 'ltr' : undefined}
+                        className={`mt-0.5 block truncate text-sm font-semibold text-[#F5F2EB] transition-colors hover:text-[#E8C868] sm:text-base ${
+                          isStaticLatin ? 'font-mono-tabular bidi-isolate' : ''
+                        }`}
                       >
-                        {account.label}
+                        {isStaticLatin ? (
+                          labelText
+                        ) : (
+                          <BidiText text={labelText} lang={lang} />
+                        )}
                       </a>
                     </div>
                   </div>
@@ -93,7 +108,7 @@ export function UnifiedAccounts({ lang }: UnifiedAccountsProps) {
                       type="button"
                       onClick={() => handleCopy(account.id, account.copyValue)}
                       aria-label={
-                        lang === 'ar' ? `نسخ ${account.label}` : `Copy ${account.label}`
+                        lang === 'ar' ? `نسخ رابط ${labelText}` : `Copy ${labelText} link`
                       }
                       className="inline-flex min-h-[38px] items-center gap-1.5 rounded-lg border border-white/15 bg-white/[0.03] px-3.5 py-1.5 text-xs font-semibold text-[#E8C868] transition-colors hover:border-[#D4AF37]/50 hover:bg-[#D4AF37]/10 cursor-pointer whitespace-nowrap"
                     >
@@ -115,7 +130,7 @@ export function UnifiedAccounts({ lang }: UnifiedAccountsProps) {
                       target={account.external ? '_blank' : undefined}
                       rel={account.external ? 'noopener noreferrer' : undefined}
                       aria-label={
-                        lang === 'ar' ? `فتح ${account.label}` : `Open ${account.label}`
+                        lang === 'ar' ? `زيارة ${labelText}` : `Visit ${labelText}`
                       }
                       className="inline-flex min-h-[38px] items-center gap-1 rounded-lg border border-[#D4AF37]/30 bg-[#D4AF37]/10 px-3.5 py-1.5 text-xs font-semibold text-[#F5F2EB] transition-colors hover:border-[#D4AF37] hover:text-[#E8C868] whitespace-nowrap"
                     >

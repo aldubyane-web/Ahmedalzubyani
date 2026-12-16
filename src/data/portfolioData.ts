@@ -61,11 +61,19 @@ export const CONTACT_INFO = {
   phoneInternational: '+966556533006',
   website: 'https://alzubyani.com',
   websiteDisplay: 'alzubyani.com',
+  linkedinUrl:
+    'https://sa.linkedin.com/in/%D8%A3%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D8%B0%D8%A8%D9%8A%D8%A7%D9%86%D9%8A-4811863a2/',
   location: {
     ar: 'المدينة المنورة، المملكة العربية السعودية',
     en: 'Madinah, Saudi Arabia',
   },
   socials: [
+    {
+      id: 'linkedin',
+      name: 'LinkedIn',
+      handle: 'LinkedIn',
+      url: 'https://sa.linkedin.com/in/%D8%A3%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D8%B0%D8%A8%D9%8A%D8%A7%D9%86%D9%8A-4811863a2/',
+    },
     {
       id: 'tiktok',
       name: 'TikTok',
@@ -1134,7 +1142,7 @@ export const TIMELINE_CONTENT = {
 export interface UnifiedAccountItem {
   id: string;
   platform: Record<Language, string>;
-  label: string;
+  label: string | Record<Language, string>;
   copyValue: string;
   href: string;
   external: boolean;
@@ -1150,8 +1158,8 @@ export const UNIFIED_ACCOUNTS_CONTENT = {
     en: 'Every verified channel & profile in one unified directory',
   },
   subtitle: {
-    ar: 'روابط وعناوين موثقة للتواصل المباشر ومتابعة أحدث التطبيقات والمشاريع، مع نسخ فوري بضغطة واحدة.',
-    en: 'Verified domains, direct email, and official social handles with one-click copy support.',
+    ar: '7 قنوات وحسابات رسمية موثقة للتواصل المباشر ومتابعة أحدث التطبيقات والمشاريع، مع نسخ فوري بضغطة واحدة.',
+    en: '7 verified official channels & social profiles for direct communication and project updates, with one-click copy support.',
   },
   items: [
     {
@@ -1169,6 +1177,15 @@ export const UNIFIED_ACCOUNTS_CONTENT = {
       copyValue: 'ahmed@alzubyani.com',
       href: 'mailto:ahmed@alzubyani.com',
       external: false,
+    },
+    {
+      id: 'linkedin',
+      platform: { ar: 'الملف المهني · لينكدإن', en: 'Professional Network · LinkedIn' },
+      label: { ar: 'لينكدإن · LinkedIn', en: 'LinkedIn' },
+      copyValue:
+        'https://sa.linkedin.com/in/%D8%A3%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D8%B0%D8%A8%D9%8A%D8%A7%D9%86%D9%8A-4811863a2/',
+      href: 'https://sa.linkedin.com/in/%D8%A3%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D8%B0%D8%A8%D9%8A%D8%A7%D9%86%D9%8A-4811863a2/',
+      external: true,
     },
     {
       id: 'tiktok',

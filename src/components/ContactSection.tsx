@@ -1,5 +1,7 @@
 import { FormEvent, useState } from 'react';
 import {
+  ArrowUpLeft,
+  ArrowUpRight,
   Check,
   Copy,
   Globe,
@@ -11,6 +13,7 @@ import {
 } from 'lucide-react';
 import { CONTACT_CONTENT, CONTACT_INFO, Language } from '../data/portfolioData';
 import { BidiText } from './BidiText';
+import { LinkedInIcon } from './LinkedInIcon';
 
 interface ContactSectionProps {
   lang: Language;
@@ -21,12 +24,13 @@ export function ContactSection({ lang }: ContactSectionProps) {
   const [email, setEmail] = useState('');
   const [subject, setSubject] = useState('');
   const [message, setMessage] = useState('');
-  const [copiedField, setCopiedField] = useState<'email' | 'phone' | null>(null);
+  const [copiedField, setCopiedField] = useState<'email' | 'phone' | 'linkedin' | null>(null);
   const [feedback, setFeedback] = useState<{ type: 'success' | 'error'; text: string } | null>(
     null
   );
+  const ExternalArrow = lang === 'ar' ? ArrowUpLeft : ArrowUpRight;
 
-  const handleCopy = async (field: 'email' | 'phone', value: string) => {
+  const handleCopy = async (field: 'email' | 'phone' | 'linkedin', value: string) => {
     try {
       await navigator.clipboard.writeText(value);
       setCopiedField(field);
@@ -218,6 +222,57 @@ export function ContactSection({ lang }: ContactSectionProps) {
                     {CONTACT_INFO.websiteDisplay}
                   </a>
                 </div>
+              </div>
+
+              {/* LinkedIn Row */}
+              <div className="flex items-center justify-between gap-4 py-4">
+                <div className="flex min-w-0 items-center gap-3">
+                  <LinkedInIcon className="h-4 w-4 shrink-0 text-[#D4AF37]" />
+                  <div className="min-w-0">
+                    <p className="text-xs text-[#A6A298]">
+                      {lang === 'ar' ? 'لينكدإن' : 'LinkedIn'}
+                    </p>
+                    <a
+                      href={CONTACT_INFO.linkedinUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={
+                        lang === 'ar'
+                          ? 'فتح حساب أحمد الذبياني على لينكدإن'
+                          : 'Open Ahmed Al-Dhubyani LinkedIn profile'
+                      }
+                      className="inline-flex items-center gap-1.5 text-sm font-medium text-[#F5F2EB] transition-colors hover:text-[#E8C868]"
+                    >
+                      <span>
+                        <BidiText
+                          text={lang === 'ar' ? 'لينكدإن · LinkedIn' : 'LinkedIn'}
+                          lang={lang}
+                        />
+                      </span>
+                      <ExternalArrow className="h-3.5 w-3.5 shrink-0 text-[#D4AF37]" aria-hidden="true" />
+                    </a>
+                  </div>
+                </div>
+                <button
+                  type="button"
+                  onClick={() => handleCopy('linkedin', CONTACT_INFO.linkedinUrl)}
+                  aria-label={
+                    lang === 'ar' ? 'نسخ رابط لينكدإن' : 'Copy LinkedIn profile link'
+                  }
+                  className="inline-flex min-h-[38px] shrink-0 items-center gap-1.5 rounded-lg border border-white/10 bg-white/[0.03] px-3 py-1.5 text-xs font-medium text-[#E8C868] transition-colors hover:border-[#D4AF37]/40 cursor-pointer"
+                >
+                  {copiedField === 'linkedin' ? (
+                    <>
+                      <Check className="h-3.5 w-3.5 text-[#169351]" aria-hidden="true" />
+                      <span>{lang === 'ar' ? 'نُسخ' : 'Copied'}</span>
+                    </>
+                  ) : (
+                    <>
+                      <Copy className="h-3.5 w-3.5" aria-hidden="true" />
+                      <span>{lang === 'ar' ? 'نسخ' : 'Copy'}</span>
+                    </>
+                  )}
+                </button>
               </div>
             </div>
 
