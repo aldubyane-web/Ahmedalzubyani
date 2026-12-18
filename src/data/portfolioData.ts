@@ -156,7 +156,7 @@ export const HERO_CONTENT = {
   counters: [
     {
       id: 'certificates',
-      target: 29,
+      target: 28,
       prefix: '',
       suffix: '',
       label: { ar: 'شهادة ووثيقة معتمدة', en: 'Verified Certificates' },
@@ -788,15 +788,15 @@ export const CERTIFICATES_CONTENT = {
     en: 'Verified professional, national, and global credentials',
   },
   subtitle: {
-    ar: 'معرض يضم 29 شهادة ووثيقة معتمدة (30 ملفًا فعليًا؛ حيث تتوفر شهادة غينيس بصيغتي الصورة و PDF) متاحة للمعاينة والتكبير داخل المعرض فقط.',
-    en: 'Complete gallery of 29 verified certificates and documents (30 distinct files, with Guinness World Records available in both image and PDF preview) for on-page viewing and enlargement only.',
+    ar: 'معرض يضم 28 شهادة ووثيقة معتمدة (29 ملفًا فعليًا؛ حيث تتوفر شهادة غينيس بصيغتي الصورة و PDF) متاحة للمعاينة والتكبير داخل المعرض فقط.',
+    en: 'Complete gallery of 28 verified certificates and documents (29 distinct files, with Guinness World Records available in both image and PDF preview) for on-page viewing and enlargement only.',
   },
   filters: [
-    { key: 'all' as const, label: { ar: 'الكل (29)', en: 'All (29)' } },
+    { key: 'all' as const, label: { ar: 'الكل (28)', en: 'All (28)' } },
     { key: 'google-ai' as const, label: { ar: 'مسار Google AI (9)', en: 'Google AI (9)' } },
     { key: 'coursera' as const, label: { ar: 'Coursera (5)', en: 'Coursera (5)' } },
     { key: 'global-honors' as const, label: { ar: 'تكريمات عالمية وهاكاثون (6)', en: 'Global & Hackathon (6)' } },
-    { key: 'national-credentials' as const, label: { ar: 'شهادات وطنية وتوثيق (9)', en: 'National & Ministry (9)' } },
+    { key: 'national-credentials' as const, label: { ar: 'شهادات وطنية وتوثيق (8)', en: 'National & Ministry (8)' } },
   ],
   viewAction: {
     ar: 'تكبير الشهادة',
@@ -1277,27 +1277,6 @@ export const CERTIFICATES_CONTENT = {
       credentialType: { ar: 'شارة إنجاز', en: 'Badge' },
       issuedDate: { ar: '6 نوفمبر 2026', en: 'Nov 6, 2026' },
       thumbnailUrl: 'assets/certificates/kaggle-python-coder.jpg',
-    },
-    {
-      id: 'maia-membership-card',
-      number: '29',
-      category: 'national-credentials',
-      issuer: { ar: 'MAIA', en: 'MAIA' },
-      title: {
-        ar: 'بطاقة عضوية MAIA',
-        en: 'MAIA Membership Card',
-      },
-      description: {
-        ar: 'بطاقة عضوية موثقة في MAIA (رقم العضوية MAIA-2026-DSJR1X).',
-        en: 'Verified MAIA membership card (Member No. MAIA-2026-DSJR1X).',
-      },
-      credentialType: { ar: 'بطاقة عضوية', en: 'Membership Card' },
-      issuedDate: {
-        ar: '06 أكتوبر 2026 (سارية حتى 31/12/2026)',
-        en: 'Oct 06, 2026 (Valid thru 31/12/2026)',
-      },
-      credentialCode: 'MAIA-2026-DSJR1X',
-      thumbnailUrl: 'assets/certificates/maia-membership-card.jpg',
     },
   ] as CertificateItem[],
 };
