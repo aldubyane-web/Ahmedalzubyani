@@ -511,7 +511,7 @@ export const FEATURED_APPS: AppProject[] = [
         'Architectural blueprint-inspired visual identity',
       ],
     },
-    svgType: 'engineer-game',
+    image: 'assets/apps/app-az-engineer-game.jpg',
   },
   {
     id: 'dream-interpretation',
