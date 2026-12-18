@@ -34,7 +34,7 @@ export interface AchievementItem {
 export interface CertificateItem {
   id: string;
   number: string;
-  category: 'google-ai' | 'global-honors' | 'national-credentials';
+  category: 'google-ai' | 'coursera' | 'global-honors' | 'national-credentials';
   issuer: Record<Language, string>;
   title: string | Record<Language, string>;
   description: Record<Language, string>;
@@ -155,7 +155,7 @@ export const HERO_CONTENT = {
   counters: [
     {
       id: 'certificates',
-      target: 16,
+      target: 29,
       prefix: '',
       suffix: '',
       label: { ar: 'شهادة ووثيقة معتمدة', en: 'Verified Certificates' },
@@ -754,14 +754,15 @@ export const CERTIFICATES_CONTENT = {
     en: 'Verified professional, national, and global credentials',
   },
   subtitle: {
-    ar: 'معرض يضم 16 شهادة ووثيقة معتمدة (17 ملفًا فعليًا؛ حيث تتوفر شهادة غينيس بصيغتي الصورة و PDF) متاحة للمعاينة والتكبير داخل المعرض فقط.',
-    en: 'Complete gallery of 16 verified certificates and documents (17 distinct files, with Guinness World Records available in both image and PDF preview) for on-page viewing and enlargement only.',
+    ar: 'معرض يضم 29 شهادة ووثيقة معتمدة (30 ملفًا فعليًا؛ حيث تتوفر شهادة غينيس بصيغتي الصورة و PDF) متاحة للمعاينة والتكبير داخل المعرض فقط.',
+    en: 'Complete gallery of 29 verified certificates and documents (30 distinct files, with Guinness World Records available in both image and PDF preview) for on-page viewing and enlargement only.',
   },
   filters: [
-    { key: 'all' as const, label: { ar: 'الكل (16)', en: 'All (16)' } },
+    { key: 'all' as const, label: { ar: 'الكل (29)', en: 'All (29)' } },
     { key: 'google-ai' as const, label: { ar: 'مسار Google AI (9)', en: 'Google AI (9)' } },
-    { key: 'global-honors' as const, label: { ar: 'تكريمات عالمية وهاكاثون (4)', en: 'Global & Hackathon (4)' } },
-    { key: 'national-credentials' as const, label: { ar: 'شهادات وطنية وتوثيق (3)', en: 'National & Ministry (3)' } },
+    { key: 'coursera' as const, label: { ar: 'Coursera (5)', en: 'Coursera (5)' } },
+    { key: 'global-honors' as const, label: { ar: 'تكريمات عالمية وهاكاثون (6)', en: 'Global & Hackathon (6)' } },
+    { key: 'national-credentials' as const, label: { ar: 'شهادات وطنية وتوثيق (9)', en: 'National & Ministry (9)' } },
   ],
   viewAction: {
     ar: 'تكبير الشهادة',
@@ -1041,6 +1042,228 @@ export const CERTIFICATES_CONTENT = {
       credentialCode: 'FL-115894515',
       pdfUrl: 'assets/aistudio/upload-618e48b6_618e48b6.pdf',
       thumbnailUrl: 'assets/certificates/upload-618e48b6_618e48b6.jpg',
+    },
+    {
+      id: 'sa-quality-management',
+      number: '17',
+      category: 'national-credentials',
+      issuer: {
+        ar: 'وزارة الموارد البشرية والتنمية الاجتماعية · مسرعة المهارات',
+        en: 'HRSD KSA · Skills Accelerator',
+      },
+      title: {
+        ar: 'إدارة الجودة في المشاريع الإنشائية',
+        en: 'Quality Management in Construction Projects',
+      },
+      description: {
+        ar: 'شهادة حضور برنامج تدريبي معتمد ضمن مبادرة مسرعة المهارات (15 ساعة معتمدة).',
+        en: 'Attendance certificate for an accredited Skills Accelerator training program (15 hours).',
+      },
+      credentialType: { ar: 'شهادة حضور', en: 'Attendance Certificate' },
+      issuedDate: { ar: '29 نوفمبر 2026', en: 'Nov 29, 2026' },
+      thumbnailUrl: 'assets/certificates/sa-quality.jpg',
+    },
+    {
+      id: 'sa-osha-safety',
+      number: '18',
+      category: 'national-credentials',
+      issuer: {
+        ar: 'وزارة الموارد البشرية والتنمية الاجتماعية · مسرعة المهارات',
+        en: 'HRSD KSA · Skills Accelerator',
+      },
+      title: {
+        ar: 'السلامة والصحة المهنية بمعايير OSHA في قطاع التشييد والأنشطة العقارية',
+        en: 'OSHA Occupational Safety & Health in Construction',
+      },
+      description: {
+        ar: 'شهادة حضور برنامج تدريبي معتمد ضمن مبادرة مسرعة المهارات (15 ساعة معتمدة).',
+        en: 'Attendance certificate for an accredited Skills Accelerator training program (15 hours).',
+      },
+      credentialType: { ar: 'شهادة حضور', en: 'Attendance Certificate' },
+      issuedDate: { ar: '29 نوفمبر 2026', en: 'Nov 29, 2026' },
+      thumbnailUrl: 'assets/certificates/sa-osha.jpg',
+    },
+    {
+      id: 'sa-data-automation',
+      number: '19',
+      category: 'national-credentials',
+      issuer: {
+        ar: 'وزارة الموارد البشرية والتنمية الاجتماعية · مسرعة المهارات',
+        en: 'HRSD KSA · Skills Accelerator',
+      },
+      title: {
+        ar: 'أتمتة البيانات وإدارة الإجراءات في المشاريع الإنشائية',
+        en: 'Data Automation & Process Management in Construction Projects',
+      },
+      description: {
+        ar: 'شهادة حضور برنامج تدريبي معتمد ضمن مبادرة مسرعة المهارات (15 ساعة معتمدة).',
+        en: 'Attendance certificate for an accredited Skills Accelerator training program (15 hours).',
+      },
+      credentialType: { ar: 'شهادة حضور', en: 'Attendance Certificate' },
+      issuedDate: { ar: '30 نوفمبر 2026', en: 'Nov 30, 2026' },
+      thumbnailUrl: 'assets/certificates/sa-automation.jpg',
+    },
+    {
+      id: 'sa-ai-construction',
+      number: '20',
+      category: 'national-credentials',
+      issuer: {
+        ar: 'وزارة الموارد البشرية والتنمية الاجتماعية · مسرعة المهارات',
+        en: 'HRSD KSA · Skills Accelerator',
+      },
+      title: {
+        ar: 'الذكاء الاصطناعي في قطاع التشييد والمقاولات',
+        en: 'AI in Construction & Contracting',
+      },
+      description: {
+        ar: 'شهادة حضور برنامج تدريبي معتمد ضمن مبادرة مسرعة المهارات (15 ساعة معتمدة).',
+        en: 'Attendance certificate for an accredited Skills Accelerator training program (15 hours).',
+      },
+      credentialType: { ar: 'شهادة حضور', en: 'Attendance Certificate' },
+      issuedDate: { ar: '29 نوفمبر 2026', en: 'Nov 29, 2026' },
+      thumbnailUrl: 'assets/certificates/sa-ai.jpg',
+    },
+    {
+      id: 'sa-risk-management',
+      number: '21',
+      category: 'national-credentials',
+      issuer: {
+        ar: 'وزارة الموارد البشرية والتنمية الاجتماعية · مسرعة المهارات',
+        en: 'HRSD KSA · Skills Accelerator',
+      },
+      title: {
+        ar: 'إدارة المخاطر في المشاريع الإنشائية',
+        en: 'Risk Management in Construction Projects',
+      },
+      description: {
+        ar: 'شهادة حضور برنامج تدريبي معتمد ضمن مبادرة مسرعة المهارات (15 ساعة معتمدة).',
+        en: 'Attendance certificate for an accredited Skills Accelerator training program (15 hours).',
+      },
+      credentialType: { ar: 'شهادة حضور', en: 'Attendance Certificate' },
+      issuedDate: { ar: '29 نوفمبر 2026', en: 'Nov 29, 2026' },
+      thumbnailUrl: 'assets/certificates/sa-risk.jpg',
+    },
+    {
+      id: 'coursera-construction-management-columbia',
+      number: '22',
+      category: 'coursera',
+      issuer: { ar: 'Coursera · Columbia University', en: 'Coursera · Columbia University' },
+      title: 'Construction Management Specialization — Columbia University',
+      description: {
+        ar: 'تخصص متكامل من جامعة كولومبيا عبر Coursera (5 دورات) في إدارة المشاريع الإنشائية.',
+        en: '5-course specialization from Columbia University on Coursera covering construction management.',
+      },
+      credentialType: { ar: 'شهادة تخصص', en: 'Specialization Certificate' },
+      issuedDate: { ar: '4 ديسمبر 2026', en: 'Dec 4, 2026' },
+      thumbnailUrl: 'assets/certificates/coursera-construction-management-columbia.jpg',
+    },
+    {
+      id: 'coursera-epm-specialization-rice',
+      number: '23',
+      category: 'coursera',
+      issuer: { ar: 'Coursera · Rice University', en: 'Coursera · Rice University' },
+      title: 'Engineering Project Management Specialization — Rice University',
+      description: {
+        ar: 'تخصص إدارة المشاريع الهندسية من جامعة رايس عبر Coursera (3 دورات).',
+        en: '3-course specialization from Rice University on Coursera in engineering project management.',
+      },
+      credentialType: { ar: 'شهادة تخصص', en: 'Specialization Certificate' },
+      issuedDate: { ar: '27 نوفمبر 2026', en: 'Nov 27, 2026' },
+      thumbnailUrl: 'assets/certificates/coursera-epm-specialization-rice.jpg',
+    },
+    {
+      id: 'coursera-epm-initiating-rice',
+      number: '24',
+      category: 'coursera',
+      issuer: { ar: 'Coursera · Rice University', en: 'Coursera · Rice University' },
+      title: 'Engineering Project Management: Initiating and Planning — Rice University',
+      description: {
+        ar: 'شهادة دورة تدريبية من جامعة رايس عبر Coursera في إطلاق وتخطيط المشاريع الهندسية.',
+        en: 'Course certificate from Rice University on Coursera covering initiating and planning.',
+      },
+      credentialType: { ar: 'شهادة دورة', en: 'Course Certificate' },
+      issuedDate: { ar: '11/10/2026', en: '11/10/2026' },
+      thumbnailUrl: 'assets/certificates/coursera-epm-initiating-rice.jpg',
+    },
+    {
+      id: 'coursera-epm-scope-rice',
+      number: '25',
+      category: 'coursera',
+      issuer: { ar: 'Coursera · Rice University', en: 'Coursera · Rice University' },
+      title: 'Engineering Project Management: Scope, Time and Cost Management — Rice University',
+      description: {
+        ar: 'شهادة دورة تدريبية من جامعة رايس عبر Coursera في إدارة النطاق والوقت والتكلفة.',
+        en: 'Course certificate from Rice University on Coursera covering scope, time, and cost management.',
+      },
+      credentialType: { ar: 'شهادة دورة', en: 'Course Certificate' },
+      issuedDate: { ar: '10/11/2026', en: '10/11/2026' },
+      thumbnailUrl: 'assets/certificates/coursera-epm-scope-rice.jpg',
+    },
+    {
+      id: 'coursera-epm-risk-rice',
+      number: '26',
+      category: 'coursera',
+      issuer: { ar: 'Coursera · Rice University', en: 'Coursera · Rice University' },
+      title: 'Engineering Project Management: Risk, Quality, Teams, and Procurement — Rice University',
+      description: {
+        ar: 'شهادة دورة تدريبية من جامعة رايس عبر Coursera في إدارة المخاطر والجودة والفرق والمشتريات.',
+        en: 'Course certificate from Rice University on Coursera covering risk, quality, teams, and procurement.',
+      },
+      credentialType: { ar: 'شهادة دورة', en: 'Course Certificate' },
+      issuedDate: { ar: '27 نوفمبر 2026', en: 'Nov 27, 2026' },
+      thumbnailUrl: 'assets/certificates/coursera-epm-risk-rice.jpg',
+    },
+    {
+      id: 'icad-best-safety-performer',
+      number: '27',
+      category: 'global-honors',
+      issuer: { ar: 'ICAD', en: 'ICAD' },
+      title: {
+        ar: 'شهادة تقدير — أفضل أداء سلامة لشهر سبتمبر 2026',
+        en: 'ICAD Certificate of Appreciation — Best Safety Performer, September 2026',
+      },
+      description: {
+        ar: 'شهادة تقدير من ICAD لأفضل أداء في مجال السلامة بمشروع توسعة الصالة الثانية بمطار الأمير محمد بن عبدالعزيز الدولي.',
+        en: 'Certificate of Appreciation from ICAD for Best Safety Performer at the PMIA Terminal 2 Expansion Project.',
+      },
+      credentialType: { ar: 'شهادة تقدير', en: 'Certificate of Appreciation' },
+      issuedDate: { ar: 'سبتمبر 2026', en: 'September 2026' },
+      thumbnailUrl: 'assets/certificates/icad-appreciation.jpg',
+    },
+    {
+      id: 'kaggle-python-coder',
+      number: '28',
+      category: 'global-honors',
+      issuer: { ar: 'Kaggle', en: 'Kaggle' },
+      title: 'Kaggle — Python Coder Badge',
+      description: {
+        ar: 'شارة Python Coder الرسمية الصادرة من منصة Kaggle.',
+        en: 'Official Python Coder badge awarded by Kaggle.',
+      },
+      credentialType: { ar: 'شارة إنجاز', en: 'Badge' },
+      issuedDate: { ar: '6 نوفمبر 2026', en: 'Nov 6, 2026' },
+      thumbnailUrl: 'assets/certificates/kaggle-python-coder.jpg',
+    },
+    {
+      id: 'maia-membership-card',
+      number: '29',
+      category: 'national-credentials',
+      issuer: { ar: 'MAIA', en: 'MAIA' },
+      title: {
+        ar: 'بطاقة عضوية MAIA',
+        en: 'MAIA Membership Card',
+      },
+      description: {
+        ar: 'بطاقة عضوية موثقة في MAIA (رقم العضوية MAIA-2026-DSJR1X).',
+        en: 'Verified MAIA membership card (Member No. MAIA-2026-DSJR1X).',
+      },
+      credentialType: { ar: 'بطاقة عضوية', en: 'Membership Card' },
+      issuedDate: {
+        ar: '06 أكتوبر 2026 (سارية حتى 31/12/2026)',
+        en: 'Oct 06, 2026 (Valid thru 31/12/2026)',
+      },
+      credentialCode: 'MAIA-2026-DSJR1X',
+      thumbnailUrl: 'assets/certificates/maia-membership-card.jpg',
     },
   ] as CertificateItem[],
 };

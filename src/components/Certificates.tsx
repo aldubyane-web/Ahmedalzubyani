@@ -183,7 +183,7 @@ export function Certificates({ lang }: CertificatesProps) {
                       lang === 'ar' ? 'text-right' : 'text-left'
                     }`}
                   >
-                    <BidiText text={titleText} lang={lang} />
+                    {isLatinTitle ? titleText : <BidiText text={titleText} lang={lang} />}
                   </h3>
 
                   <p className="mt-2 line-clamp-2 text-xs leading-relaxed text-[#A6A298] sm:text-sm">
@@ -271,7 +271,11 @@ export function Certificates({ lang }: CertificatesProps) {
                     lang === 'ar' ? 'text-right' : 'text-left'
                   }`}
                 >
-                  <BidiText text={getCertTitle(selectedCert, lang)} lang={lang} />
+                  {typeof selectedCert.title === 'string' || lang === 'en' ? (
+                    getCertTitle(selectedCert, lang)
+                  ) : (
+                    <BidiText text={getCertTitle(selectedCert, lang)} lang={lang} />
+                  )}
                 </h3>
                 <p className="mt-1.5 text-sm text-[#A6A298]">
                   <BidiText text={selectedCert.description[lang]} lang={lang} />
