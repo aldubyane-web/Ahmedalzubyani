@@ -5,6 +5,7 @@ import {
   CheckCircle2,
   ClipboardCheck,
   Compass,
+  ExternalLink,
   FileSpreadsheet,
   Map,
   QrCode,
@@ -287,6 +288,39 @@ function ModalAppVisual({ app, lang }: { app: AppProject; lang: Language }) {
   return <GoldLineArtVisual app={app} lang={lang} />;
 }
 
+function CardAppVisual({ app, lang }: { app: AppProject; lang: Language }) {
+  const [imgFailed, setImgFailed] = useState(false);
+
+  if (app.image && !imgFailed) {
+    return (
+      <div className="relative h-full w-full overflow-hidden">
+        <img
+          src={app.image}
+          alt={app.title[lang]}
+          loading="lazy"
+          referrerPolicy="no-referrer"
+          onError={() => setImgFailed(true)}
+          className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+        />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-x-0 top-0 h-20 bg-gradient-to-b from-[#060608]/80 via-[#060608]/35 to-transparent"
+        />
+        <div className="pointer-events-none absolute inset-x-0 top-0 z-10 flex items-center justify-between p-5 text-[11px] font-mono-tabular text-[#A6A298]">
+          <span className="uppercase text-[#E8C868]/95 drop-shadow-[0_1px_2px_rgba(0,0,0,0.9)]">
+            {app.category}
+          </span>
+          <span className="text-[#169351] drop-shadow-[0_1px_2px_rgba(0,0,0,0.9)]">
+            {app.year}
+          </span>
+        </div>
+      </div>
+    );
+  }
+
+  return <GoldLineArtVisual app={app} lang={lang} />;
+}
+
 function TiltAppCard({
   app,
   lang,
@@ -340,7 +374,7 @@ function TiltAppCard({
         }}
       />
 
-      {/* Bespoke Gold Line-Art Frame (4:3 Aspect Ratio) */}
+      {/* App Preview Image (cover) or Gold Line-Art Frame (4:3 Aspect Ratio) */}
       <button
         type="button"
         onClick={() => onSelect(app)}
@@ -351,7 +385,7 @@ function TiltAppCard({
         }
         className="relative aspect-[4/3] w-full overflow-hidden border-b border-white/10 text-start cursor-pointer"
       >
-        <GoldLineArtVisual app={app} lang={lang} />
+        <CardAppVisual app={app} lang={lang} />
       </button>
 
       {/* Card Content */}
@@ -546,13 +580,25 @@ export function FeaturedApps({ lang }: FeaturedAppsProps) {
               >
                 {lang === 'ar' ? 'إغلاق' : 'Close'}
               </button>
-              <a
-                href="#contact"
-                onClick={() => setSelectedApp(null)}
-                className="inline-flex min-h-[42px] items-center gap-2 rounded-xl bg-[#D4AF37] px-5 py-2 text-xs font-bold text-[#060608] transition-colors hover:bg-[#E8C868]"
-              >
-                <span>{lang === 'ar' ? 'اطلب نسخة أو استشارة مماثلة' : 'Inquire About This Solution'}</span>
-              </a>
+              {selectedApp.detailsUrl ? (
+                <a
+                  href={selectedApp.detailsUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex min-h-[42px] items-center gap-2 rounded-xl bg-[#D4AF37] px-5 py-2 text-xs font-bold text-[#060608] transition-colors hover:bg-[#E8C868]"
+                >
+                  <span>{lang === 'ar' ? 'عرض التفاصيل' : 'View Details'}</span>
+                  <ExternalLink className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                </a>
+              ) : (
+                <a
+                  href="#contact"
+                  onClick={() => setSelectedApp(null)}
+                  className="inline-flex min-h-[42px] items-center gap-2 rounded-xl bg-[#D4AF37] px-5 py-2 text-xs font-bold text-[#060608] transition-colors hover:bg-[#E8C868]"
+                >
+                  <span>{lang === 'ar' ? 'اطلب نسخة أو استشارة مماثلة' : 'Inquire About This Solution'}</span>
+                </a>
+              )}
             </div>
           </div>
         </div>

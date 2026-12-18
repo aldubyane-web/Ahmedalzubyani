@@ -12,6 +12,7 @@ export interface AppProject {
   highlights: Record<Language, string[]>;
   image?: string;
   svgType?: 'barcode' | 'engineer-game';
+  detailsUrl?: string;
 }
 
 export interface ServiceItem {
@@ -163,7 +164,7 @@ export const HERO_CONTENT = {
     },
     {
       id: 'apps',
-      target: 6,
+      target: 7,
       prefix: '',
       suffix: '',
       label: { ar: 'تطبيقات ومنصات رائدة', en: 'Flagship Apps & Platforms' },
@@ -350,7 +351,7 @@ export const FEATURED_APPS: AppProject[] = [
         'Margin sensitivity modeling and executive bid generation',
       ],
     },
-    image: PORTFOLIO_ASSETS.tenderPlatform,
+    image: 'assets/apps/app-tender-platform.jpg',
   },
   {
     id: 'mukhattati',
@@ -382,7 +383,7 @@ export const FEATURED_APPS: AppProject[] = [
         'Instant alignment between architects, owners, and contractors',
       ],
     },
-    image: PORTFOLIO_ASSETS.mukhattati,
+    image: 'assets/apps/app-mukhattati.jpg',
   },
   {
     id: 'site-inspector',
@@ -414,7 +415,7 @@ export const FEATURED_APPS: AppProject[] = [
         'One-tap formatted PDF field reports directly from site',
       ],
     },
-    image: PORTFOLIO_ASSETS.siteInspector,
+    image: 'assets/apps/app-site-inspector.jpg',
   },
   {
     id: 'barcode-progress',
@@ -446,7 +447,7 @@ export const FEATURED_APPS: AppProject[] = [
         'Eliminates manual paperwork and quantity discrepancies',
       ],
     },
-    svgType: 'barcode',
+    image: 'assets/apps/app-barcode-tracking.jpg',
   },
   {
     id: 'smart-legal',
@@ -478,7 +479,7 @@ export const FEATURED_APPS: AppProject[] = [
         'High-accuracy Arabic legal terminology comprehension',
       ],
     },
-    image: PORTFOLIO_ASSETS.legalConsultant,
+    image: 'assets/apps/app-legal-advisor.jpg',
   },
   {
     id: 'az-engineer-game',
@@ -511,6 +512,39 @@ export const FEATURED_APPS: AppProject[] = [
       ],
     },
     svgType: 'engineer-game',
+  },
+  {
+    id: 'dream-interpretation',
+    category: 'interactive',
+    categoryLabel: { ar: 'تطبيق تفاعلي', en: 'Interactive App' },
+    platformLabel: { ar: 'ويب · ذكاء اصطناعي', en: 'Web · Applied AI' },
+    year: '2025',
+    title: {
+      ar: 'تعبير الرؤيا',
+      en: 'Dream Interpretation',
+    },
+    subtitle: {
+      ar: 'تعبير الرؤى والأحلام وفق الكتاب والسنة بخصوصية تامة',
+      en: 'Dream interpretation guided by the Quran and Sunnah with full privacy',
+    },
+    description: {
+      ar: 'تطبيق ذكي لتعبير الرؤى والأحلام بالذكاء الاصطناعي وفق الكتاب والسنة، بتجربة عربية كاملة وخصوصية تامة',
+      en: 'An AI-powered application for interpreting dreams and visions according to the Quran and Sunnah, featuring a full Arabic experience and complete privacy.',
+    },
+    highlights: {
+      ar: [
+        'تعبير الرؤى والأحلام بالذكاء الاصطناعي وفق الكتاب والسنة',
+        'تجربة عربية كاملة',
+        'خصوصية تامة للمستخدمين',
+      ],
+      en: [
+        'AI-powered dream and vision interpretation according to the Quran and Sunnah',
+        'Full Arabic experience',
+        'Complete user privacy',
+      ],
+    },
+    image: 'assets/apps/app-dream-interpretation.jpg',
+    detailsUrl: 'https://www.alzubyani.com',
   },
 ];
 
