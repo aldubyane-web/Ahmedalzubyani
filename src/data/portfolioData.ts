@@ -83,14 +83,14 @@ export const CONTACT_INFO = {
     {
       id: 'instagram',
       name: 'Instagram',
-      handle: '@ahmeddevrooya',
-      url: 'https://www.instagram.com/ahmeddevrooya',
+      handle: '@ahmedalzubyani',
+      url: 'https://www.instagram.com/ahmedalzubyani',
     },
     {
       id: 'facebook',
       name: 'Facebook',
-      handle: 'facebook.com/doramobda',
-      url: 'https://www.facebook.com/doramobda',
+      handle: 'facebook.com/ahmedalzubyani',
+      url: 'https://facebook.com/ahmedalzubyani',
     },
     {
       id: 'snapchat',
@@ -1198,17 +1198,17 @@ export const UNIFIED_ACCOUNTS_CONTENT = {
     {
       id: 'instagram',
       platform: { ar: 'إنستغرام · Instagram', en: 'Instagram' },
-      label: '@ahmeddevrooya',
-      copyValue: '@ahmeddevrooya',
-      href: 'https://www.instagram.com/ahmeddevrooya',
+      label: '@ahmedalzubyani',
+      copyValue: '@ahmedalzubyani',
+      href: 'https://www.instagram.com/ahmedalzubyani',
       external: true,
     },
     {
       id: 'facebook',
       platform: { ar: 'فيسبوك · Facebook', en: 'Facebook' },
-      label: 'facebook.com/doramobda',
-      copyValue: 'https://www.facebook.com/doramobda',
-      href: 'https://www.facebook.com/doramobda',
+      label: 'facebook.com/ahmedalzubyani',
+      copyValue: 'https://facebook.com/ahmedalzubyani',
+      href: 'https://facebook.com/ahmedalzubyani',
       external: true,
     },
     {
