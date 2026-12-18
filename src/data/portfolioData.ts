@@ -155,7 +155,7 @@ export const HERO_CONTENT = {
   counters: [
     {
       id: 'certificates',
-      target: 15,
+      target: 16,
       prefix: '',
       suffix: '',
       label: { ar: 'شهادة ووثيقة معتمدة', en: 'Verified Certificates' },
@@ -754,13 +754,13 @@ export const CERTIFICATES_CONTENT = {
     en: 'Verified professional, national, and global credentials',
   },
   subtitle: {
-    ar: 'معرض يضم 15 شهادة ووثيقة معتمدة (16 ملفًا فعليًا؛ حيث تتوفر شهادة غينيس بصيغتي الصورة و PDF) متاحة للمعاينة والتكبير داخل المعرض فقط.',
-    en: 'Complete gallery of 15 verified certificates and documents (16 distinct files, with Guinness World Records available in both image and PDF preview) for on-page viewing and enlargement only.',
+    ar: 'معرض يضم 16 شهادة ووثيقة معتمدة (17 ملفًا فعليًا؛ حيث تتوفر شهادة غينيس بصيغتي الصورة و PDF) متاحة للمعاينة والتكبير داخل المعرض فقط.',
+    en: 'Complete gallery of 16 verified certificates and documents (17 distinct files, with Guinness World Records available in both image and PDF preview) for on-page viewing and enlargement only.',
   },
   filters: [
-    { key: 'all' as const, label: { ar: 'الكل (15)', en: 'All (15)' } },
+    { key: 'all' as const, label: { ar: 'الكل (16)', en: 'All (16)' } },
     { key: 'google-ai' as const, label: { ar: 'مسار Google AI (9)', en: 'Google AI (9)' } },
-    { key: 'global-honors' as const, label: { ar: 'تكريمات عالمية وهاكاثون (3)', en: 'Global & Hackathon (3)' } },
+    { key: 'global-honors' as const, label: { ar: 'تكريمات عالمية وهاكاثون (4)', en: 'Global & Hackathon (4)' } },
     { key: 'national-credentials' as const, label: { ar: 'شهادات وطنية وتوثيق (3)', en: 'National & Ministry (3)' } },
   ],
   viewAction: {
@@ -962,8 +962,25 @@ export const CERTIFICATES_CONTENT = {
       thumbnailUrl: 'assets/aistudio/154912_3_f3mj_bfeb44ec.jpg',
     },
     {
-      id: 'mot-ai-applications',
+      id: 'manara-ai-hackathon-participation',
       number: '13',
+      category: 'global-honors',
+      issuer: { ar: 'Manara (منارة)', en: 'Manara' },
+      title: {
+        ar: 'شهادة مشاركة — هاكاثون الذكاء الاصطناعي بالمدينة المنورة',
+        en: 'Almadinah AI Hackathon — Participation Certificate',
+      },
+      description: {
+        ar: 'شهادة مشاركة في هاكاثون الذكاء الاصطناعي بالمدينة المنورة (النسخة الثانية)، صادرة عن منارة لأحمد الذبياني.',
+        en: 'Participation certificate for the Almadinah AI Hackathon (2nd Edition), issued by Manara to Ahmed Al-Dhubyani.',
+      },
+      credentialType: { ar: 'شهادة مشاركة', en: 'Participation Certificate' },
+      issuedDate: { ar: '9 ديسمبر 2026', en: 'Dec 9, 2026' },
+      thumbnailUrl: 'assets/certificates/Manara_AI_Hackathon_Participation.jpg',
+    },
+    {
+      id: 'mot-ai-applications',
+      number: '14',
       category: 'national-credentials',
       issuer: {
         ar: 'وزارة النقل والخدمات اللوجستية · وكالة تنمية القدرات البشرية',
@@ -984,7 +1001,7 @@ export const CERTIFICATES_CONTENT = {
     },
     {
       id: 'mot-data-science',
-      number: '14',
+      number: '15',
       category: 'national-credentials',
       issuer: {
         ar: 'وزارة النقل والخدمات اللوجستية · وكالة تنمية القدرات البشرية',
@@ -1005,7 +1022,7 @@ export const CERTIFICATES_CONTENT = {
     },
     {
       id: 'hrsd-freelancing-practitioner-cert',
-      number: '15',
+      number: '16',
       category: 'national-credentials',
       issuer: {
         ar: 'وزارة الموارد البشرية والتنمية الاجتماعية · العمل الحر',
