@@ -87,13 +87,13 @@ export function CountersRow({ lang }: CountersRowProps) {
       className="relative py-10 sm:py-12"
     >
       <div className="mx-auto max-w-[1200px] px-4 sm:px-6">
-        <div className="grid grid-cols-1 gap-px overflow-hidden rounded-2xl border border-[#D4AF37]/25 bg-white/10 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid grid-cols-1 gap-px overflow-hidden rounded-2xl border border-[#D4AF37]/35 bg-[#D4AF37]/15 shadow-[0_20px_45px_-15px_rgba(0,0,0,0.9)] sm:grid-cols-2 lg:grid-cols-4">
           {HERO_CONTENT.counters.map((counter, idx) => (
             <div
               key={counter.id}
-              className="bg-[#0A0A0E]/95 px-6 py-6 transition-colors duration-200 hover:bg-[#101016]"
+              className="bg-gradient-to-b from-[#0F0F16] via-[#0A0A0F] to-[#07070A] px-6 py-6 transition-all duration-200 hover:from-[#151522] hover:to-[#0C0C12]"
             >
-              <div className="font-mono-tabular text-2xl font-bold tracking-tight text-[#E8C868] sm:text-3xl">
+              <div className="font-mono-tabular text-2xl font-bold tracking-tight text-[#ECD078] sm:text-3xl">
                 <bdi dir="ltr" className="bidi-isolate">
                   {counter.prefix}
                   {formatNumber(counts[idx] ?? counter.target, counter.id)}

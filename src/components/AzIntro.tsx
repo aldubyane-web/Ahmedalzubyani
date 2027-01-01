@@ -66,7 +66,7 @@ export function AzIntro({ lang }: AzIntroProps) {
           e.stopPropagation();
           setPhase('done');
         }}
-        className="absolute top-6 inset-e-6 inline-flex min-h-[40px] items-center rounded-lg border border-white/15 bg-white/[0.04] px-4 py-1.5 text-xs font-semibold text-[#E8C868] transition-colors hover:border-[#D4AF37] hover:bg-[#D4AF37]/15 cursor-pointer"
+        className="absolute top-6 inset-e-6 btn-gold-secondary inline-flex min-h-[40px] items-center px-4 py-1.5 text-xs font-semibold cursor-pointer"
       >
         {lang === 'ar' ? 'تخطي المقدمة' : 'Skip Intro'}
       </button>

@@ -82,7 +82,7 @@ export function Header({ lang, onToggleLang }: HeaderProps) {
             type="button"
             onClick={onToggleLang}
             aria-label={lang === 'ar' ? 'Switch language to English' : 'تبديل اللغة إلى العربية'}
-            className="inline-flex min-h-[40px] items-center gap-2 rounded-lg border border-[#D4AF37]/35 bg-[#D4AF37]/10 px-4 py-2 text-xs font-semibold text-[#E8C868] transition-colors duration-200 hover:border-[#D4AF37] hover:bg-[#D4AF37]/20 whitespace-nowrap shrink-0 cursor-pointer"
+            className="btn-gold-secondary inline-flex min-h-[40px] items-center gap-2 px-4 py-2 text-xs font-semibold whitespace-nowrap shrink-0 cursor-pointer"
           >
             <Globe className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
             <span>{lang === 'ar' ? 'English' : 'العربية'}</span>

@@ -51,9 +51,9 @@ export function LegalFooter({ lang, onToggleLang }: LegalFooterProps) {
                     role="tab"
                     aria-selected={isActive}
                     onClick={() => setActiveTab(tab.id)}
-                    className={`min-h-[38px] rounded-lg px-3.5 py-1.5 text-xs font-semibold transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
+                    className={`min-h-[38px] rounded-lg px-3.5 py-1.5 text-xs font-semibold transition-all duration-200 whitespace-nowrap shrink-0 cursor-pointer ${
                       isActive
-                        ? 'bg-[#D4AF37] text-[#060608]'
+                        ? 'bg-gradient-to-r from-[#F3D375] via-[#D4AF37] to-[#B89025] text-[#060608] shadow-[0_2px_12px_rgba(212,175,55,0.35)]'
                         : 'text-[#A6A298] hover:text-[#F5F2EB]'
                     }`}
                   >
@@ -69,7 +69,7 @@ export function LegalFooter({ lang, onToggleLang }: LegalFooterProps) {
             {currentClauses.map((clause) => (
               <article
                 key={clause.title}
-                className="rounded-2xl border border-white/10 bg-[#0A0A0E]/90 p-6 text-start"
+                className="glass-surface glass-surface-hover rounded-2xl p-6 text-start"
               >
                 <h3 className="flex items-baseline gap-2 text-base font-bold text-[#E8C868]">
                   <bdi dir="ltr" className="font-mono-tabular bidi-isolate shrink-0">

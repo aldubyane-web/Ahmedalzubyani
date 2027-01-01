@@ -369,7 +369,7 @@ export function Certificates({ lang }: CertificatesProps) {
               <button
                 type="button"
                 onClick={() => setSelectedCert(null)}
-                className="min-h-[42px] rounded-xl bg-[#D4AF37] px-5 py-2 text-xs font-bold text-[#060608] transition-colors hover:bg-[#E8C868] cursor-pointer"
+                className="btn-gold-primary min-h-[42px] px-6 py-2 text-xs font-bold cursor-pointer"
               >
                 {lang === 'ar' ? 'إغلاق' : 'Close'}
               </button>

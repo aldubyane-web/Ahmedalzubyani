@@ -110,7 +110,7 @@ export function UnifiedAccounts({ lang }: UnifiedAccountsProps) {
                       aria-label={
                         lang === 'ar' ? `نسخ رابط ${labelText}` : `Copy ${labelText} link`
                       }
-                      className="inline-flex min-h-[38px] items-center gap-1.5 rounded-lg border border-white/15 bg-white/[0.03] px-3.5 py-1.5 text-xs font-semibold text-[#E8C868] transition-colors hover:border-[#D4AF37]/50 hover:bg-[#D4AF37]/10 cursor-pointer whitespace-nowrap"
+                      className="btn-gold-secondary inline-flex min-h-[38px] items-center gap-1.5 px-3.5 py-1.5 text-xs font-semibold cursor-pointer whitespace-nowrap"
                     >
                       {isCopied ? (
                         <>
@@ -132,7 +132,7 @@ export function UnifiedAccounts({ lang }: UnifiedAccountsProps) {
                       aria-label={
                         lang === 'ar' ? `زيارة ${labelText}` : `Visit ${labelText}`
                       }
-                      className="inline-flex min-h-[38px] items-center gap-1 rounded-lg border border-[#D4AF37]/30 bg-[#D4AF37]/10 px-3.5 py-1.5 text-xs font-semibold text-[#F5F2EB] transition-colors hover:border-[#D4AF37] hover:text-[#E8C868] whitespace-nowrap"
+                      className="btn-gold-primary inline-flex min-h-[38px] items-center gap-1 px-3.5 py-1.5 text-xs font-bold whitespace-nowrap"
                     >
                       <span>{lang === 'ar' ? 'فتح' : 'Open'}</span>
                       <ExternalArrow className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />

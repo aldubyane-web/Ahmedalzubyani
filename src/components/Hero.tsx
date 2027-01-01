@@ -8,6 +8,7 @@ import {
   Layers,
 } from 'lucide-react';
 import { HERO_CONTENT, Language, PORTFOLIO_ASSETS } from '../data/portfolioData';
+import { AzGoldSeal } from './AzGoldSeal';
 import { BidiText } from './BidiText';
 
 interface HeroProps {
@@ -181,19 +182,27 @@ export function Hero({ lang }: HeroProps) {
             }}
           >
             <div>
-              {/* Quiet unboxed metadata kicker with Saudi emerald/gold bar */}
-              <div className="mb-5 flex flex-wrap items-center gap-3 text-xs font-medium tracking-wide text-[#A6A298] sm:text-sm">
-                <span
-                  aria-hidden="true"
-                  className="inline-block h-[2px] w-7 bg-gradient-to-r from-[#006C35] to-[#D4AF37]"
-                />
-                <span>{HERO_CONTENT.kicker[lang]}</span>
-                <span aria-hidden="true" className="text-[#D4AF37]/60">
-                  ·
-                </span>
-                <bdi dir="ltr" className="bidi-isolate font-semibold text-[#E8C868]">
-                  {HERO_CONTENT.brand}
-                </bdi>
+              {/* Prominent Large AZ Gold Seal + Unboxed Metadata Kicker */}
+              <div className="mb-6 flex items-center gap-4">
+                <AzGoldSeal size={88} className="sm:w-[102px] sm:h-[102px] drop-shadow-[0_0_28px_rgba(212,175,55,0.4)]" />
+                <div className="min-w-0">
+                  <div className="flex flex-wrap items-center gap-2 text-xs font-medium tracking-wide text-[#A6A298] sm:text-sm">
+                    <span
+                      aria-hidden="true"
+                      className="inline-block h-[2px] w-6 bg-gradient-to-r from-[#006C35] to-[#D4AF37]"
+                    />
+                    <span>{HERO_CONTENT.kicker[lang]}</span>
+                    <span aria-hidden="true" className="text-[#D4AF37]/60">
+                      ·
+                    </span>
+                    <bdi dir="ltr" className="bidi-isolate font-semibold text-[#E8C868]">
+                      {HERO_CONTENT.brand}
+                    </bdi>
+                  </div>
+                  <p className="mt-1 text-xs font-mono-tabular text-[#ECD078]/85">
+                    {lang === 'ar' ? 'الختم الرسمي المعتمد · AZ Digital Alchemy' : 'Official Verified Seal · AZ Digital Alchemy'}
+                  </p>
+                </div>
               </div>
 
               {/* Shimmering Gold-Gradient Name (Primary + Bilingual Counterpart) */}
@@ -218,11 +227,11 @@ export function Hero({ lang }: HeroProps) {
               </p>
             </div>
 
-            {/* Primary & Secondary CTAs */}
+            {/* Primary & Secondary CTAs with luxury gold styling */}
             <div className="mt-8 flex flex-wrap items-center gap-4 pt-2">
               <a
                 href="#apps"
-                className="inline-flex min-h-[44px] items-center gap-2.5 rounded-xl bg-[#D4AF37] px-6 py-3 text-sm font-bold text-[#060608] transition-all duration-200 hover:bg-[#E8C868] hover:shadow-[0_0_24px_-4px_rgba(212,175,55,0.55)] whitespace-nowrap shrink-0"
+                className="btn-gold-primary inline-flex min-h-[46px] items-center gap-2.5 px-6 py-3 text-sm whitespace-nowrap shrink-0"
               >
                 <span>{HERO_CONTENT.primaryCta[lang]}</span>
                 <PrimaryArrow className="h-4 w-4 shrink-0" aria-hidden="true" />
@@ -230,7 +239,7 @@ export function Hero({ lang }: HeroProps) {
 
               <a
                 href="#contact"
-                className="inline-flex min-h-[44px] items-center gap-2 rounded-xl border border-white/15 bg-white/[0.03] px-5 py-3 text-sm font-semibold text-[#F5F2EB] transition-colors duration-200 hover:border-[#D4AF37]/50 hover:text-[#E8C868] whitespace-nowrap shrink-0"
+                className="btn-gold-secondary inline-flex min-h-[46px] items-center gap-2 px-5 py-3 text-sm whitespace-nowrap shrink-0"
               >
                 <span>{HERO_CONTENT.secondaryCta[lang]}</span>
                 <SecondaryArrow className="h-4 w-4 shrink-0" aria-hidden="true" />

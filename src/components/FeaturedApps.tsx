@@ -412,7 +412,7 @@ function TiltAppCard({
           </p>
         </div>
 
-        <div className="mt-6 border-t border-white/10 pt-4">
+        <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-white/10 pt-4">
           <button
             type="button"
             onClick={() => onSelect(app)}
@@ -421,6 +421,19 @@ function TiltAppCard({
             <span>{lang === 'ar' ? 'استعراض التفاصيل والمزايا' : 'Explore Capabilities'}</span>
             <ArrowIcon className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
           </button>
+
+          {app.detailsUrl && (
+            <a
+              href={app.detailsUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={(e) => e.stopPropagation()}
+              className="inline-flex min-h-[34px] items-center gap-1.5 rounded-lg border border-[#D4AF37]/35 bg-[#D4AF37]/10 px-3 py-1 text-xs font-mono-tabular text-[#ECD078] transition-all duration-200 hover:border-[#D4AF37] hover:bg-[#D4AF37]/20 hover:text-[#FFFFFF]"
+            >
+              <bdi dir="ltr">{app.detailsDisplay || app.detailsUrl.replace(/^https?:\/\//, '')}</bdi>
+              <ExternalLink className="h-3 w-3 shrink-0 text-[#D4AF37]" aria-hidden="true" />
+            </a>
+          )}
         </div>
       </div>
     </article>
@@ -504,11 +517,11 @@ export function FeaturedApps({ lang }: FeaturedAppsProps) {
           role="dialog"
           aria-modal="true"
           aria-labelledby="app-modal-title"
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-4 backdrop-blur-md"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/85 p-4 backdrop-blur-md"
           onClick={() => setSelectedApp(null)}
         >
           <div
-            className="glass-surface relative max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-2xl border border-[#D4AF37]/30 bg-[#0A0A0E] p-6 sm:p-8"
+            className="glass-surface relative max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-2xl border border-[#D4AF37]/35 bg-[#0A0A0E] p-6 sm:p-8"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-start justify-between gap-4">
@@ -576,7 +589,7 @@ export function FeaturedApps({ lang }: FeaturedAppsProps) {
               <button
                 type="button"
                 onClick={() => setSelectedApp(null)}
-                className="min-h-[42px] rounded-xl border border-white/15 px-4 py-2 text-xs font-semibold text-[#A6A298] transition-colors hover:text-[#F5F2EB] cursor-pointer"
+                className="btn-gold-secondary min-h-[42px] px-4 py-2 text-xs font-semibold cursor-pointer"
               >
                 {lang === 'ar' ? 'إغلاق' : 'Close'}
               </button>
@@ -585,16 +598,16 @@ export function FeaturedApps({ lang }: FeaturedAppsProps) {
                   href={selectedApp.detailsUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex min-h-[42px] items-center gap-2 rounded-xl bg-[#D4AF37] px-5 py-2 text-xs font-bold text-[#060608] transition-colors hover:bg-[#E8C868]"
+                  className="btn-gold-primary inline-flex min-h-[42px] items-center gap-2 px-5 py-2 text-xs font-bold whitespace-nowrap"
                 >
-                  <span>{lang === 'ar' ? 'عرض التفاصيل' : 'View Details'}</span>
+                  <span dir="ltr">{selectedApp.detailsDisplay || selectedApp.detailsUrl.replace(/^https?:\/\//, '')}</span>
                   <ExternalLink className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
                 </a>
               ) : (
                 <a
                   href="#contact"
                   onClick={() => setSelectedApp(null)}
-                  className="inline-flex min-h-[42px] items-center gap-2 rounded-xl bg-[#D4AF37] px-5 py-2 text-xs font-bold text-[#060608] transition-colors hover:bg-[#E8C868]"
+                  className="btn-gold-primary inline-flex min-h-[42px] items-center gap-2 px-5 py-2 text-xs font-bold"
                 >
                   <span>{lang === 'ar' ? 'اطلب نسخة أو استشارة مماثلة' : 'Inquire About This Solution'}</span>
                 </a>

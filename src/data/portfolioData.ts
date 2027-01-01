@@ -13,6 +13,7 @@ export interface AppProject {
   image?: string;
   svgType?: 'barcode' | 'engineer-game';
   detailsUrl?: string;
+  detailsDisplay?: string;
 }
 
 export interface ServiceItem {
@@ -352,6 +353,8 @@ export const FEATURED_APPS: AppProject[] = [
       ],
     },
     image: 'assets/apps/app-tender-platform.jpg',
+    detailsUrl: 'https://prof.alzubyani.com',
+    detailsDisplay: 'prof.alzubyani.com',
   },
   {
     id: 'mukhattati',
@@ -384,6 +387,8 @@ export const FEATURED_APPS: AppProject[] = [
       ],
     },
     image: 'assets/apps/app-mukhattati.jpg',
+    detailsUrl: 'https://plan.alzubyani.com',
+    detailsDisplay: 'plan.alzubyani.com',
   },
   {
     id: 'site-inspector',
@@ -416,6 +421,8 @@ export const FEATURED_APPS: AppProject[] = [
       ],
     },
     image: 'assets/apps/app-site-inspector.jpg',
+    detailsUrl: 'https://site.alzubyani.com',
+    detailsDisplay: 'site.alzubyani.com',
   },
   {
     id: 'barcode-progress',
@@ -448,6 +455,8 @@ export const FEATURED_APPS: AppProject[] = [
       ],
     },
     image: 'assets/apps/app-barcode-tracking.jpg',
+    detailsUrl: 'https://barcode.alzubyani.com',
+    detailsDisplay: 'barcode.alzubyani.com',
   },
   {
     id: 'smart-legal',
@@ -456,7 +465,7 @@ export const FEATURED_APPS: AppProject[] = [
     platformLabel: { ar: 'ويب · ذكاء اصطناعي', en: 'Web · Legal AI' },
     year: '2026',
     title: {
-      ar: 'المستشار القانوني الذكي',
+      ar: 'المستشار العدلي الذكي',
       en: 'Smart Legal Consultant',
     },
     subtitle: {
@@ -480,6 +489,8 @@ export const FEATURED_APPS: AppProject[] = [
       ],
     },
     image: 'assets/apps/app-legal-advisor.jpg',
+    detailsUrl: 'https://advisor.alzubyani.com',
+    detailsDisplay: 'advisor.alzubyani.com',
   },
   {
     id: 'az-engineer-game',
@@ -545,6 +556,7 @@ export const FEATURED_APPS: AppProject[] = [
     },
     image: 'assets/apps/app-dream-interpretation.jpg',
     detailsUrl: 'https://www.alzubyani.com',
+    detailsDisplay: 'www.alzubyani.com',
   },
 ];
 

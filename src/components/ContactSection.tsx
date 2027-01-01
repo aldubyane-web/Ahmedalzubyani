@@ -281,7 +281,7 @@ export function ContactSection({ lang }: ContactSectionProps) {
               <button
                 type="button"
                 onClick={handleDownloadVCard}
-                className="inline-flex min-h-[46px] w-full items-center justify-center gap-2.5 rounded-xl border border-[#D4AF37]/45 bg-gradient-to-r from-[#D4AF37]/15 via-[#006C35]/15 to-[#D4AF37]/15 px-5 py-3 text-sm font-bold text-[#F5F2EB] transition-colors hover:border-[#D4AF37] hover:text-[#E8C868] cursor-pointer"
+                className="btn-gold-secondary inline-flex min-h-[46px] w-full items-center justify-center gap-2.5 px-5 py-3 text-sm font-bold cursor-pointer"
               >
                 <UserPlus className="h-4 w-4 shrink-0 text-[#E8C868]" aria-hidden="true" />
                 <span>
@@ -411,7 +411,7 @@ export function ContactSection({ lang }: ContactSectionProps) {
               <div className="mt-6 flex flex-wrap items-center justify-between gap-4">
                 <button
                   type="submit"
-                  className="inline-flex min-h-[44px] items-center gap-2 rounded-xl bg-[#D4AF37] px-6 py-3 text-sm font-bold text-[#060608] transition-colors hover:bg-[#E8C868] cursor-pointer"
+                  className="btn-gold-primary inline-flex min-h-[46px] items-center gap-2 px-7 py-3 text-sm font-bold cursor-pointer"
                 >
                   <Send className="h-4 w-4 shrink-0" aria-hidden="true" />
                   <span>{CONTACT_CONTENT.form.submitBtn[lang]}</span>
